@@ -12,5 +12,5 @@ import { OpenAi_4o } from './modal/OpenAI_40'
 export const modals: Record<ValidModel, ModalInterface> = {
   'openai_3.5_turbo': new OpenAI_3_5_turbo(),
   openai_4o: new OpenAi_4o(),
-  'gemini_1.5_pro': new GeminiAI_1_5_pro(),
+  'gemini_2.0_flash': new GeminiAI_1_5_pro(),
 }
